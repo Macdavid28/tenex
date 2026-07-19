@@ -53,7 +53,14 @@
       "options": {
         "targetName": "test"
       },
-      "exclude": ["apps/tenex-auth-e2e/**/*"]
+      "exclude": [
+        "apps/tenex-auth-e2e/**/*",
+        "organizations-e2e/**/*",
+        "apps/organizations-e2e/**/*",
+        "api-e2e/**/*",
+        "apps/api-e2e/**/*",
+        "apps/auth-e2e/**/*"
+      ]
     }
   ],
   "targetDefaults": {

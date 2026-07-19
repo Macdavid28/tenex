@@ -4,10 +4,10 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/tenex-auth-e2e"
+      "path": "./apps/auth-e2e"
     },
     {
-      "path": "./apps/tenex-auth"
+      "path": "./apps/auth"
     }
   ]
 }
